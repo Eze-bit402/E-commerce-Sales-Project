@@ -83,7 +83,7 @@ ggplot(commerce, aes(x = region, y = amount)) +
     y = "Amount") +
   theme_minimal()
 ```
-<img width="3600" height="2400" alt="Total_Revenue_by_Region" src="https://github.com/user-attachments/assets/f5a4d5bc-4ecc-4d69-a26f-85606f306de4" />
+<img width="3600" height="2400" alt="Total_Revenue_by_Region" src="https://github.com/user-attachments/assets/1dbc95a6-0eac-43c1-b7e5-6f03e58af73a" />
 
 Q2: Total Transactions across each Region
 ```{r warning=FALSE}
