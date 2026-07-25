@@ -80,7 +80,7 @@ ggplot(commerce, aes(x = region, y = amount)) +
   labs(
     title = "Total Revenue by Region",
     x = "Region",
-    y = "Total Revenue") +
+    y = "Amount") +
   theme_minimal()
 ```
 <img width="3600" height="2400" alt="Total_Revenue_by_Region" src="https://github.com/user-attachments/assets/f5a4d5bc-4ecc-4d69-a26f-85606f306de4" />
