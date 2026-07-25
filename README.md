@@ -7,7 +7,7 @@ This project will analyse the utilization o the e-commerce (online) website in  
 # Methodology
 # Trend Analysis & Visualizations 
 # Key Findings
-# Recommendation
+# Recommendations
 # Author
 
 ## Project Overview
@@ -140,13 +140,15 @@ ggplot(commerce, aes(x=age_range,fill = region))+
 
 Correlation and regression analysis showed that demographic variables such as region and purchase mode had limited predictive power for customer age, indicating that age is influenced by factors beyond the variables available in this dataset. However, classification models demonstrated that age and region can moderately predict purchase mode, and demographic and behavioral variables can also predict customer region with reasonable accuracy.
 
-## Recommendation
+## Recommendations
 1.	Blackwell should increase targeted online marketing campaigns for elderly customers, who show a higher propensity for online purchases.
 	2.	The company should improve website usability and accessibility to encourage more online transactions among all age groups.
 	3.	Regional spending insights should be used to design region-specific promotions and pricing strategies to maximize revenue.
 	4.	Additional customer attributes such as income level, education, and loyalty membership should be collected to improve predictive modeling accuracy.
 
-
+## 👩🏽‍💻 Author
+Ezeigbokwe Blessing
+Data Analytics | Machine Learning | R
 
 
 
