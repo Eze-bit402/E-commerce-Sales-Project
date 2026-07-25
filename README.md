@@ -102,9 +102,9 @@ ggplot(commerce, aes(x = region)) +
     y = "Count") +
   theme_minimal()
 ```
-<img width="3600" height="2400" alt="Transactions_count_by_Region" src="https://github.com/user-attachments/assets/6f20c318-57fb-44df-b4f0-ceb7867e1194" />
+<img width="3600" height="2400" alt="Transactions_count_by_Region" src="https://github.com/user-attachments/assets/cf5b1b9e-d4b3-40c4-83d0-f62cd90ade9e" />
 
-Q3: If older customers buy more online than in-store, according to our vp of sales, how much did they spend
+Q3: If older customers buy more online than in-store, according to our vp of sales
 
 ```{r}
 ggplot(commerce, aes(x = age_range, fill = purchase.mode)) +
