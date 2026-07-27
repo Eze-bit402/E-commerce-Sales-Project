@@ -142,9 +142,12 @@ Correlation and regression analysis showed that demographic variables such as re
 
 ## Recommendations
 1.	Blackwell should increase targeted online marketing campaigns for elderly customers, who show a higher propensity for online purchases.
+   
 	2.	The company should improve website usability and accessibility to encourage more online transactions among all age groups.
-	3.	Regional spending insights should be used to design region-specific promotions and pricing strategies to maximize revenue.
-	4.	Additional customer attributes such as income level, education, and loyalty membership should be collected to improve predictive modeling accuracy.
+    
+	4.	Regional spending insights should be used to design region-specific promotions and pricing strategies to maximize revenue.
+    
+	6.	Additional customer attributes such as income level, education, and loyalty membership should be collected to improve predictive modeling accuracy.
 
 ## 👩🏽‍💻 Author
 Ezeigbokwe Blessing
