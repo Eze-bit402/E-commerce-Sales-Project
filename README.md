@@ -15,9 +15,9 @@ The goal of this project is to identify purchasing patterns, while doing that, t
  - Total Revenue across each region?
  - Total transactions across each region?
  - Do customers in different  regions spend more per transaction? ( North, South, East, and West) And which region spends the most? 
- -If older customers buy more online than in-store, according to our VP of sales, how much did they spend in total and per transaction? 
- -What amount of electronics do older customers purchase per transaction? Do they buy more electronics online compared to younger customers who buy in-store? 
- -Does the age of a customer influence how much customers spend per transaction and in total?
+ - If older customers buy more online than in-store, according to our VP of sales, how much did they spend in total and per transaction? 
+ - What amount of electronics do older customers purchase per transaction? Do they buy more electronics online compared to younger customers who buy in-store? 
+ - Does the age of a customer influence how much customers spend per transaction and in total?
 
 ## Data Source 
 The primary dataset used for this analysis is the Demographic_Data(5).csv file, containing detailed information about each sale made by Blackwell Company.
