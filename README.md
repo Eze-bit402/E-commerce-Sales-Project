@@ -1,5 +1,5 @@
 # E-commerce Customer Sales Analysis 
-This project will analyse the utilization o the e-commerce (online) website in  driving sales. Data collected at Blackwell's e-commerce customer's transaction data over a year will be analyzed to identify purchasing patterns between online and in-store modes of purchase.  
+This project will analyse the utilization of the e-commerce (online) website in  driving sales. Data collected at Blackwell's e-commerce customer's transaction data over a year will be analyzed to identify purchasing patterns between online and in-store modes of purchase.  
 ## Table of Contents
 # Project Overview
 # Data source 
@@ -11,13 +11,13 @@ This project will analyse the utilization o the e-commerce (online) website in  
 # Author
 
 ## Project Overview
-The goal of this project is to identify purchasing patterns, while doing that, this project aims to answer the ollowing questions.
+The goal of this project is to identify purchasing patterns, while doing that, this project aims to answer the following questions.
  - Total Revenue across each region?
- - Total transaction across each region?
+ - Total transactions across each region?
  - Do customers in different  regions spend more per transaction? ( North, South, East, and West) And which region spends the most? 
--If older customers buy more online than in-store, according to our VP of sales, how much did they spend in total and per transaction? 
--What amount of electronics do older customers purchase per transaction? Do they buy more electronics online compared to younger customers who buy in-store? 
--Does the age of a customer influence how much customers spend per transaction and in total?
+ -If older customers buy more online than in-store, according to our VP of sales, how much did they spend in total and per transaction? 
+ -What amount of electronics do older customers purchase per transaction? Do they buy more electronics online compared to younger customers who buy in-store? 
+ -Does the age of a customer influence how much customers spend per transaction and in total?
 
 ## Data Source 
 The primary dataset used for this analysis is the Demographic_Data(5).csv file, containing detailed information about each sale made by Blackwell Company.
@@ -42,7 +42,7 @@ The primary dataset used for this analysis is the Demographic_Data(5).csv file, 
 ```{r}
 commerce <- distinct(Demo)
 ```
-2 Exploratory Data Analysis — distribution checks, outlier detection, category-level summaries.
+2 **Exploratory Data Analysis** — distribution checks, outlier detection, category-level summaries.
 (outlier detection using boxplot)
 ```{r}
 boxplot(commerce$amount)
